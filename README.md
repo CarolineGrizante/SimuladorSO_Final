@@ -1,119 +1,145 @@
-# Simulador SO com interface visual-> WPF
+<h1 align="center"> Operating System Simulator (WPF Interface) </h1>
 
-**⚠️ IMPORTANTE:**  
-Essa versão contém uma interface visual
+<p align="center">
+  An <strong>Operating System Simulator</strong> with a graphical user interface developed in <strong>C# and WPF</strong>, allowing interactive visualization of the core subsystems of an OS.
+</p>
 
-Para que os processos carreguem e atualizem corretamente:  
-- **Carregue o arquivo TXT duas vezes** pelo menu **Arquivo → Carregar Workload**.  
-- Para visualizar novos processos criados, vá em **Simulação → Executar Ciclo**.  
-  Somente após executar um ciclo o novo processo aparecerá corretamente no **Escalonador**, **Memória** e no **Relatório Final**.  
-- O projeto **não permite a criação de threads**, apenas processos.
+<p align="center">
+  <a href="README.pt-BR.md">🇧🇷 Read in Portuguese</a>
+</p>
 
----
-
-## 📌 Sobre o Projeto
-
-Este projeto implementa um **Simulador de Sistema Operacional** com interface gráfica desenvolvida em **WPF**, permitindo visualizar de forma interativa o funcionamento dos principais módulos de um SO:
-
-- Gerenciamento de processos  
-- Visualização de threads  
-- Escalonamento  
-- Memória  
-- Dispositivos de Entrada/Saída  
-- Sistema de Arquivos  
-- Métricas detalhadas e relatório final  
-
-A solução é dividida em dois componentes principais:
-
-- **SimuladorSOInterface** – Interface gráfica WPF  
-- **SimuladorSOLogica** – Núcleo do sistema operacional
+> ⚠️ **Important Usage Notes:**  
+> This version features a visual interface. For processes to load and update properly:
+> - **Load the TXT file twice** via the menu **Arquivo → Carregar Workload** (*File → Load Workload*).
+> - To view newly created processes, go to **Simulação → Executar Ciclo** (*Simulation → Run Cycle*). Only after running a cycle will the new process appear correctly in the **Scheduler**, **Memory**, and **Final Report**.
+> - This project **does not support creating new threads**, only processes.
 
 ---
 
-# 📁 Estrutura da Solução
-**SimuladorSOInterface**
-Interface visual desenvolvida em **WPF**.
+## About the Project
+
+This project implements an **Operating System Simulator** with a **WPF** graphical interface, allowing interactive visualization of how the main modules of an OS work:
+
+- Process management
+- Thread visualization
+- CPU scheduling
+- Memory management
+- Input/Output (I/O) devices
+- File System
+- Detailed metrics and final report
+
+The solution is divided into two main components:
+
+- **SimuladorSOInterface** – WPF graphical user interface
+- **SimuladorSOLogica** – Operating system core logic
+
+---
+
+## Solution Structure
+
+**SimuladorSOInterface**  
+Visual interface developed in **WPF**.
 
 **SimuladorSOLogica**  
-Contém toda a lógica do simulador — o “núcleo do SO”.
-Cada diretório representa um módulo real de um sistema operacional:
-- **Processos** – ciclo de vida dos processos  
-- **Threads** – estruturas internas  
-- **Escalonamento** – FCFS, Round Robin, Prioridades  
-- **Memória** – páginas, molduras, TLB, políticas de alocação  
-- **Entrada/Saída** – dispositivos simulados  
-- **Sistema de Arquivos** – diretórios e blocos  
-- **Métricas** – cálculo e geração de relatório final  
+Contains all the simulator's core logic — the "OS kernel." Each directory represents a real Operating System module:
+- **Processos** – Process lifecycle
+- **Threads** – Internal structures
+- **Escalonamento** – FCFS, Round Robin, Priorities
+- **Memória** – Pages, frames, TLB, allocation policies
+- **Entrada/Saída** – Simulated I/O devices
+- **Sistema de Arquivos** – Directories and blocks
+- **Métricas** – Calculation and final report generation
 
 ---
 
-# ▶️ Como Usar
+## ▶️ How to Use
 
-1️ Inicie o programa 
-2️ Vá em **Arquivo → Carregar Configuração**  
-⚠ **Carregue o arquivo TXT duas vezes**.
-
-3️ Execute um ciclo da simulação  
-Menu: **Simulação → Executar Ciclo**
-
-4️ Observe as abas:
-- Processos  
-- Escalonador  
-- Memória  
-- Entrada/Saída  
-- Sistema de Arquivos  
-
-## 5️⃣ Gere o relatório final  
-Menu: **Métricas → Gerar Relatório**
-
----
-## 📷 Imagens da Aplicação
-
-A pasta simulador contém **5 imagens** e **3 GIFs** demonstrando a execução e as telas do simulador. 
-
-![Tela principal do simulador](SimuladorFinal/img1.png)  
-*Figura 1 — Tela principal do simulador.*
-
-![Opção arquivo](SimuladorFinal/img2.png)  
-*Figura 2 — Carregando o arquivo texto.*
-
-![Simulação](SimuladorFinal/img3.png)  
-*Figura 3 — Executar ciclo para analisar um novo processo criado- processo 14.*
-
-![Configurações](SimuladorFinal/img4.png)  
-*Figura 4 — Configurações do simulador.*
-
-![Métricas](SimuladorFinal/img3.png)  
-*Figura 5 — Gerando relatório.*
-
-### Animações (GIFs)
-![Execução passo-a-passo](SimuladorFinal/Gif11.gif)  
-*GIF 1 — Carregando o arquivo texto.*
-
-![Gerenciando um processo](SimuladorFinal/Gif12.gif)  
-*GIF 2 — Adicionando e gerenciando um novo processo.*
-
-![Relatório](SimuladorFinal/Gif13.gif)  
-*GIF 3 — Gerando relatório.*
-
----
-## 🎯 Objetivo do Projeto
-
-Este simulador foi desenvolvido com os seguintes objetivos:
-
-- Demonstrar de forma didática e visual como funciona o interior de um Sistema Operacional.
-- Implementar uma arquitetura modular semelhante a sistemas reais.
-- Permitir experimentação e estudos de algoritmos de escalonamento, memória e E/S.
-- Facilitar o aprendizado através de menus e simulação interativa.
+1. Start the application.
+2. Go to **Arquivo → Carregar Configuração** (*File → Load Configuration*).  
+   ⚠️ **Load the TXT file twice.**
+3. Run a simulation cycle via **Simulação → Executar Ciclo** (*Simulation → Run Cycle*).
+4. Explore the tabs:
+   - Processes
+   - Scheduler
+   - Memory
+   - Input/Output (I/O)
+   - File System
+5. Generate the final report via **Métricas → Gerar Relatório** (*Metrics → Generate Report*).
 
 ---
 
-## ▶️ Como Executar
+## Screenshots and GIFs
 
-1. Clone o repositório:
-```bash
-git clone https://github.com/CarolineGrizante/SimuladorSO_Final
+The `SimuladorFinal` folder contains **5 images** and **3 GIFs** demonstrating the simulator's execution and screens.
 
+![Main simulator screen](SimuladorFinal/img1.png)  
+*Figure 1 — Main simulator screen.*
 
+![File option](SimuladorFinal/img2.png)  
+*Figure 2 — Loading the text file.*
 
+![Simulation](SimuladorFinal/img3.png)  
+*Figure 3 — Running a cycle to analyze a newly created process (process 14).*
 
+![Settings](SimuladorFinal/img4.png)  
+*Figure 4 — Simulator settings.*
+
+![Metrics](SimuladorFinal/img3.png)  
+*Figure 5 — Generating the report.*
+
+### Animations (GIFs)
+
+![Step-by-step execution](SimuladorFinal/Gif11.gif)  
+*GIF 1 — Loading the text file.*
+
+![Managing a process](SimuladorFinal/Gif12.gif)  
+*GIF 2 — Adding and managing a new process.*
+
+![Report](SimuladorFinal/Gif13.gif)  
+*GIF 3 — Generating the report.*
+
+---
+
+## Project Objectives
+
+This simulator was developed with the following goals:
+
+- Demonstrate didactically and visually how the internals of an Operating System work.
+- Implement a modular architecture similar to real-world systems.
+- Enable experimentation and study of scheduling, memory, and I/O algorithms.
+- Facilitate learning through menus and interactive simulation.
+
+---
+
+## Technologies Used
+
+- **Language:** C#
+- **UI Framework:** WPF (.NET)
+- **Paradigm:** Object-Oriented Programming (OOP)
+- **Architecture:** Modular multi-project solution
+
+---
+
+## How to Run the Project
+
+### Prerequisites
+- [.NET SDK](https://dotnet.microsoft.com/download) installed
+- [Visual Studio](https://visualstudio.microsoft.com/) (recommended for WPF applications on Windows)
+
+### Steps
+1. Clone this repository:
+   ```bash
+   git clone [https://github.com/CarolineGrizante/SimuladorSO_Final.git](https://github.com/CarolineGrizante/SimuladorSO_Final.git)
+   ```
+2. Navigate to the project folder:
+   ```bash
+   cd SimuladorSO_Final
+   ```
+3. Open the `.sln` file in **Visual Studio** and press `F5` to build and run the project.
+   *(Make sure `SimuladorSOInterface` is set as the Startup Project in Solution Explorer.)*
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
